@@ -1,0 +1,11 @@
+[kernel] Parsing pass9/imex_mac_v3.c (with preprocessing)
+[kernel] pass9/imex_mac_v3.c:105: 
+  syntax error:
+  Location: "pass9/imex_mac_v3.c", line 105, before or at token: acc
+  103       double s = 0.0, c = 0.0;
+  104       int i, total = N * N;
+  105       /*@ ghost real acc; */
+                          ^
+  106       /*@ ghost acc = 0.0; */
+  107       /*@ loop invariant 0 <= i <= total;
+[kernel] Frama-C aborted: invalid user input.

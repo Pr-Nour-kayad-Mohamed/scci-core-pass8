@@ -1,0 +1,18 @@
+[kernel] Parsing pass9/imex_mac_v3.c (with preprocessing)
+[kernel:parser:decimal-float] pass9/imex_mac_v3.c:204: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Missing RTE guards
+[wp] 22 goals scheduled
+[wp] [Timeout] typed_ref_enforce_gauge_loop_invariant_2_established (Qed 7ms) (Alt-Ergo)
+[wp] [Timeout] typed_ref_enforce_gauge_loop_invariant_2_preserved (Qed 24ms) (Alt-Ergo)
+[wp] [Timeout] typed_ref_enforce_gauge_ensures_gauge (Qed 26ms) (Alt-Ergo)
+[wp] [Timeout] typed_ref_enforce_gauge_loop_invariant_4_preserved (Qed 45ms) (Alt-Ergo)
+[wp] Proved goals:   20 / 24
+  Terminating:       1
+  Unreachable:       1
+  Qed:              16 (7ms-9ms-77ms)
+  Alt-Ergo 2.6.2:    1 (1.3s)
+  Gappa 1.4.1:       1 (13ms)
+  Timeout:           4

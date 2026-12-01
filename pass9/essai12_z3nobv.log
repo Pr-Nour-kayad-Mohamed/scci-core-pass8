@@ -1,0 +1,4 @@
+[wp] User Error: Unknown prover z3@noBV
+[wp] Deferred error message was emitted during execution:
+  Unknown prover z3@noBV
+[kernel] Plug-in wp aborted: invalid user input.
