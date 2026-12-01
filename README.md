@@ -1,5 +1,7 @@
 # SCCI-CORE — Passe 8
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24702436.svg)](https://doi.org/10.5281/zenodo.24702436)
+
 Bornes IEEE 754 et runs WP enforce_gauge/diffusion (Frama-C 33 / WP /
 Alt-Ergo 2.4.2 et 2.6.5 / Gappa 1.4.1).
 
@@ -18,4 +20,5 @@ Passe 7 v2 : DOI 10.5281/zenodo.24646815 (toutes versions :
 10.5281/zenodo.24622514).
 
 ## DOI de la Passe 8
-À compléter après la première release Zenodo.
+Version v1 : 10.5281/zenodo.24702436 (toutes versions :
+10.5281/zenodo.24702435).

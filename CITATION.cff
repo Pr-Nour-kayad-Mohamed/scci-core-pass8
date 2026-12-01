@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Vérification formelle ACSL/WP — Passe 8 : bornes IEEE 754 et runs WP enforce_gauge/diffusion"
 title: "SCCI-CORE — Passe 8 : Bornes IEEE 754 et runs WP"
 version: "1.0.0"
+doi: 10.5281/zenodo.24702436
 date-released: "2026-12-01"
 license: CC-BY-4.0
 authors:
