@@ -210,3 +210,10 @@ séparément par Gappa sur des buts mono-opération.
   (= `bak_baseline` = `bak_essai2`) ;
 - Commit d'archivage : `8dd318c` (23 fichiers, branche `pass9`),
   tag `pass9-archive`.
+
+DOI Zenodo de la Passe 9 : 10.5281/zenodo.24734004
+(DOI toutes versions du dépôt SCCI-CORE : 10.5281/zenodo.24702435 ;
+version précédente — Passe 8 v1 : 10.5281/zenodo.24702436).
+Archive source : release GitHub « pass9-archive » (commit 112be30),
+SHA-256 de scci-core-pass8-pass9-archive.tar.gz :
+7fb961ff773351f1e5f06472d26710665bddb1c93a6b4a5477ed7c45574978ee.
