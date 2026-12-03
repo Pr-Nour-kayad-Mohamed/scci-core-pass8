@@ -141,9 +141,16 @@ static void enforce_gauge(double *phi, int N)
     /*@ assert \forall integer k; 0 <= k < total ==>
         \abs(phi[k] - (\at(phi[k],Pre) - s)) <= 3e-10; */
     /*@ assert \forall integer k; 0 <= k < total ==>
+        phi[k] - (\at(phi[k],Pre) - sum_at(\at(phi,Pre), total) / total)
+        == (phi[k] - \at(phi[k],Pre) + s)
+         + (sum_at(\at(phi,Pre), total) / total - s); */
+    /*@ assert \forall integer k; 0 <= k < total ==>
+        \abs(phi[k] - \at(phi[k],Pre) + s) <= 3e-10; */
+    /*@ assert \abs(sum_at(\at(phi,Pre), total) / total - s) <= 5e-10; */
+    /*@ assert \forall integer k; 0 <= k < total ==>
         \abs(phi[k] - (\at(phi[k],Pre) - sum_at(\at(phi,Pre), total) / total))
-        <= \abs(phi[k] - (\at(phi[k],Pre) - s))
-         + \abs(s - sum_at(\at(phi,Pre), total) / total); */
+        <= \abs(phi[k] - \at(phi[k],Pre) + s)
+         + \abs(sum_at(\at(phi,Pre), total) / total - s); */
     /*@ assert \forall integer k; 0 <= k < total ==>
         \abs(phi[k] - (\at(phi[k],Pre) - sum_at(\at(phi,Pre), total) / total)) <= 8e-10; */
 }
