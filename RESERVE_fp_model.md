@@ -36,3 +36,12 @@
 - Fichier : `scci_core_pass10.tar.gz`
 - SHA-256 : `3ff762d2a4a0c656dd02115be3d3f556d7b1931a9c2cd14a3f80d6cc0f23323b`
 - Commit de référence : `56c65d8` (ancêtrité validée : `530c1b9` dans l'historique poussé)
+
+### DOI Zenodo passe 10
+- Dépôt : SCCI-CORE — Passe 10 (v3 du concept 10.5281/zenodo.24702435)
+- DOI de version : 10.5281/zenodo.24770332
+- Publié : 2026-12-03 ; md5 fichier déposé : 913c3a0bd34240e4ccab696b2434b597
+- Chaîne complète : Termux (run19, commit 530c1b9) → GitHub release pass10-archive
+  (commit 56c65d8, SHA-256 3ff762d2...) → Zenodo v3 (10.5281/zenodo.24770332)
+- Passe 10 close. Travail restant : réassemblage Coq des deux feuilles
+  (coq_ensures_gauge.v, coq_assert_13.v) hors session Termux.
