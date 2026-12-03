@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Vérification formelle ACSL/WP — Passe 8 : bornes IEEE 754 et runs WP enforce_gauge/diffusion"
+title: "SCCI-CORE — Passe 8 : Bornes IEEE 754 et runs WP"
+version: "1.0.0"
+doi: 10.5281/zenodo.24702436
+date-released: "2026-12-01"
+license: CC-BY-4.0
+authors:
+  - family-names: "NOUR KAYAD"
+    given-names: "Mohamed"
+    affiliation: "MENFOP, République de Djibouti"
+    orcid: "https://orcid.org/0009-0002-1443-7599"
+related-resources:
+  - type: software
+    title: "SCCI-CORE Passe 7 v2 — Archive de vérification formelle avec renfort IEEE"
+    doi: "10.5281/zenodo.24646815"
+  - type: software
+    title: "IMEX-MAC 2D — Section 6 Numerical Suite"
+    doi: "10.5281/zenodo.24562722"

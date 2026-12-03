@@ -1,24 +1,29 @@
-# SCCI-CORE — Passe 8
+# SCCI-CORE — Passe 10
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24702436.svg)](https://doi.org/10.5281/zenodo.24702436)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24770332.svg)](https://doi.org/10.5281/zenodo.24770332)
 
-Bornes IEEE 754 et runs WP enforce_gauge/diffusion (Frama-C 33 / WP /
-Alt-Ergo 2.4.2 et 2.6.5 / Gappa 1.4.1).
+Plateau WP 57/59 sur enforce_gauge, gauge_elements prouvée (Frama-C 33.0
+Arsenic / WP / Z3 4.8.12 / Alt-Ergo 2.6.2, timeout 180 s).
 
 ## Résultats
-- Lemmes IEEE 754 : 2/6 prouvés (Alt-Ergo 2.6.5), 4 axiomes explicites ;
-  variantes A-D sans gain, cause probable non démontrée.
-- enforce_gauge : 19/20 (timeout sur ensures_gauge, inchangé).
-- diffusion implicit_diffusion_cg_aniso : 36/96 (35 Qed, 1 Alt-Ergo
-  2.4.2, 60 timeouts).
+- enforce_gauge : 57/59 buts prouvés (contre 21/24 en passe 9) ;
+  les deux timeouts de la passe 9 sont prouvés après restructuration.
+- Nouvelle propriété gauge_elements prouvée : chaque élément corrigé de
+  la moyenne exacte à 1e-9 près.
+- Tous les RTE prouvés (débordement N <= 46340, finitudes).
+- 2 feuilles Coq restantes (ensures_gauge, assert_13), squelettes fournis
+  dans pass10/coq_*.v.
 
 ## Intégrité
-Voir pass8/SHA256SUMS.txt (11 fichiers couverts).
+Voir scci_core_pass10/SHA256SUMS.txt (9 fichiers couverts).
+SHA-256 archive : 3ff762d2a4a0c656dd02115be3d3f556d7b1931a9c2cd14a3f80d6cc0f23323b
 
 ## Antécédent
-Passe 7 v2 : DOI 10.5281/zenodo.24646815 (toutes versions :
-10.5281/zenodo.24622514).
-
-## DOI de la Passe 8
-Version v1 : 10.5281/zenodo.24702436 (toutes versions :
+Passe 9 v2 : DOI 10.5281/zenodo.24734004 (toutes versions :
 10.5281/zenodo.24702435).
+
+## DOI de la Passe 10
+Version v3 : 10.5281/zenodo.24770332 (toutes versions :
+10.5281/zenodo.24702435).
+
+Release : https://github.com/Pr-Nour-kayad-Mohamed/scci-core-pass8/releases/tag/pass10-archive
