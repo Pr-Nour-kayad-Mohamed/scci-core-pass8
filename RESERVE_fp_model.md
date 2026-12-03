@@ -31,3 +31,8 @@
   (bloc `laplacian` md5 `e067fb8f9c71928f2bd0b446da7761ff`, identique dans les 3 copies v3).
   **Enseignement** : commit Git immédiat après chaque run valide (appliqué à partir de `bce5834`).
 - État final sauvegardé : `imex_mac_v4.c.bak_run19`, logs `run17.log`/`run18.log`/`run19.log`.
+
+### Intégrité de l'archive passe 10
+- Fichier : `scci_core_pass10.tar.gz`
+- SHA-256 : `3ff762d2a4a0c656dd02115be3d3f556d7b1931a9c2cd14a3f80d6cc0f23323b`
+- Commit de référence : `56c65d8` (ancêtrité validée : `530c1b9` dans l'historique poussé)
