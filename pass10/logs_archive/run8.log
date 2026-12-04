@@ -1,0 +1,5 @@
+[kernel] Parsing imex_mac_v4.c (with preprocessing)
+[kernel:annot-error] imex_mac_v4.c:38: Failure: 
+  subscripted value is neither array nor pointer. Ignoring global annotation
+[kernel] User Error: warning annot-error treated as fatal error.
+[kernel] Frama-C aborted: invalid user input.

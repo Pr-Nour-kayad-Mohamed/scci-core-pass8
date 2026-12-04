@@ -1,0 +1,24 @@
+[kernel] Parsing imex_mac_v4.c (with preprocessing)
+[kernel:parser:decimal-float] imex_mac_v4.c:204: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function enforce_gauge
+[wp] 32 goals scheduled
+[wp] [Timeout] typed_enforce_gauge_assert_rte_signed_overflow_2 (Qed 6ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_enforce_gauge_ensures_gauge (Qed 32ms) (Z3) (Cached)
+[wp] [Timeout] typed_enforce_gauge_assert_rte_is_nan_or_infinite (Qed 39ms) (Z3) (Cached)
+[wp] [Timeout] typed_enforce_gauge_loop_invariant_2_preserved (Qed 39ms) (Z3) (Cached)
+[wp] [Timeout] typed_enforce_gauge_assert_rte_is_nan_or_infinite_2 (Qed 42ms) (Z3) (Cached)
+[wp] [Timeout] typed_enforce_gauge_loop_invariant_4_preserved (Qed 81ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_enforce_gauge_assert_rte_is_nan_or_infinite_3 (Qed 84ms) (Alt-Ergo) (Cached)
+[wp] [Cache] updated:23
+[wp] Proved goals:   27 / 34
+  Terminating:       1
+  Unreachable:       1
+  Qed:              18 (6ms-22ms-117ms)
+  Alt-Ergo 2.6.2:    6 (173ms-2.0s)
+  Z3 4.8.12:         1 (207ms)
+  Timeout:           7

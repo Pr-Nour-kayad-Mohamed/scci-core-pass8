@@ -1,0 +1,14 @@
+[kernel] Parsing imex_mac_v4.c (with preprocessing)
+[kernel] imex_mac_v4.c:106: 
+  syntax error:
+  Location: "imex_mac_v4.c", line 106, before or at token: gs
+            /*@ ghost real gs = 0.0;*/
+                          ^
+  in code pre-processed from the original source
+  104       double s = 0.0;
+  105       int i, total = N * N;
+  106       //@ ghost real gs = 0.0;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  107       /*@ loop invariant 0 <= i <= total;
+  108           loop invariant gs == sum_at(\at(phi,Pre), i);
+[kernel] Frama-C aborted: invalid user input.

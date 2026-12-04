@@ -1,0 +1,20 @@
+[kernel] Parsing imex_mac_v4.c (with preprocessing)
+[kernel:parser:decimal-float] imex_mac_v4.c:225: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function enforce_gauge
+[wp] 48 goals scheduled
+[wp] [Timeout] typed_enforce_gauge_ensures_gauge_elements (Qed 70ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_enforce_gauge_ensures_gauge (Qed 70ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_enforce_gauge_assert_6 (Qed 92ms) (Alt-Ergo) (Cached)
+[wp] [Cache] updated:35
+[wp] Proved goals:   47 / 50
+  Terminating:       1
+  Unreachable:       1
+  Qed:              23 (9ms-67ms-352ms)
+  Alt-Ergo 2.6.2:   20 (188ms-14.8s-1'27s)
+  Z3 4.8.12:         2 (105ms-199ms)
+  Timeout:           3
