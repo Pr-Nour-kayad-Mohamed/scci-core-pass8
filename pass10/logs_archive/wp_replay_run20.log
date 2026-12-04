@@ -1,0 +1,4 @@
+[wp] User Error: Unknown prover enforce
+[wp] Deferred error message was emitted during execution:
+  Unknown prover enforce
+[kernel] Plug-in wp aborted: invalid user input.
