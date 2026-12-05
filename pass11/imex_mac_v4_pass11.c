@@ -197,9 +197,12 @@ static void laplacian(const double *x, double *out, int N, double h)
 
 /* Laplacien anisotrope : kx*d2/dx2 + ky*d2/dy2 (pour la diffusion de T) */
 /*@
-    requires N > 0 && h > 0;
+    requires N > 0 && N <= CG_ANISO_MAX_N && h > 0;
+    requires \is_finite(h) && \is_finite(kx) && \is_finite(ky);
+    requires \forall integer k; 0 <= k < N*N ==> \is_finite(x[k]);
     requires \valid_read(x + (0 .. N*N-1));
     requires \valid(out + (0 .. N*N-1));
+    requires \separated(x + (0 .. N*N-1), out + (0 .. N*N-1));
     assigns out[0 .. N*N-1];
 */
 static void laplacian_aniso(const double *x, double *out, int N, double h,
@@ -261,12 +264,19 @@ static void implicit_diffusion_cg(const double *x, double *out,
     /*@ loop invariant 0 <= k <= n;
         loop assigns k, rr;
         loop variant n - k; */
+/*@ loop invariant 0 <= k <= n;
+    loop assigns k, rr;
+    loop variant n - k; */
     for (k = 0; k < n; k++) rr += r[k] * r[k];
     resid = sqrt(rr);
 
     /*@ loop invariant 0 <= it <= 500;
         loop assigns it, k, out[0 .. n-1], r[0 .. n-1], p[0 .. n-1], Ap[0 .. n-1], rr, rr_new, resid, alpha, beta, pAp;
         loop variant 500 - it; */
+/*@ loop invariant 0 <= it <= 500;
+    loop assigns it, out[0 .. n-1], r[0 .. n-1], p[0 .. n-1], Ap[0 .. n-1];
+    loop assigns alpha, beta, rr, rr_new, resid, pAp;
+    loop variant 500 - it; */
     for (it = 0; it < 500 && resid > tol; it++) {
         laplacian(p, Ap, N, h);
         pAp = 0.0;
@@ -279,6 +289,9 @@ static void implicit_diffusion_cg(const double *x, double *out,
     /*@ loop invariant 0 <= k <= n;
         loop assigns k, out[0 .. n-1];
         loop variant n - k; */
+/*@ loop invariant 0 <= k <= n;
+    loop assigns k, out[0 .. n-1];
+    loop variant n - k; */
         for (k = 0; k < n; k++) out[k] += alpha * p[k];
     /*@ loop invariant 0 <= k <= n;
         loop assigns k, r[0 .. n-1];
@@ -288,11 +301,17 @@ static void implicit_diffusion_cg(const double *x, double *out,
     /*@ loop invariant 0 <= k <= n;
         loop assigns k, rr_new;
         loop variant n - k; */
+/*@ loop invariant 0 <= k <= n;
+    loop assigns k, rr_new;
+    loop variant n - k; */
         for (k = 0; k < n; k++) rr_new += r[k] * r[k];
         beta = rr_new / rr;
     /*@ loop invariant 0 <= k <= n;
         loop assigns k, p[0 .. n-1];
         loop variant n - k; */
+/*@ loop invariant 0 <= k <= n;
+    loop assigns k, p[0 .. n-1];
+    loop variant n - k; */
         for (k = 0; k < n; k++) p[k] = r[k] + beta * p[k];
         rr = rr_new;
         resid = sqrt(rr);
@@ -320,6 +339,9 @@ static void implicit_diffusion_cg_aniso(const double *x, double *out,
 
     memcpy(out, x, n * sizeof(double));
     laplacian_aniso(out, Ax, N, h, kx, ky);
+/*@ loop invariant 0 <= k <= n;
+    loop assigns k, r[0 .. n-1], p[0 .. n-1];
+    loop variant n - k; */
     for (k = 0; k < n; k++) {
         r[k] = dt * Ax[k];          /* r = b - A*x0 = dt*(kx*dxx+ky*dyy)*x */
         p[k] = r[k];
@@ -331,10 +353,16 @@ static void implicit_diffusion_cg_aniso(const double *x, double *out,
     for (it = 0; it < 500 && resid > tol; it++) {
         laplacian_aniso(p, Ap, N, h, kx, ky);
         pAp = 0.0;
+/*@ loop invariant 0 <= k <= n;
+    loop assigns k, pAp;
+    loop variant n - k; */
         for (k = 0; k < n; k++) pAp += p[k] * (p[k] - dt * Ap[k]);
         if (fabs(pAp) < 1e-300) break;
         alpha = rr / pAp;
         for (k = 0; k < n; k++) out[k] += alpha * p[k];
+/*@ loop invariant 0 <= k <= n;
+    loop assigns k, r[0 .. n-1];
+    loop variant n - k; */
         for (k = 0; k < n; k++) r[k] -= alpha * (p[k] - dt * Ap[k]);
         rr_new = 0.0;
         for (k = 0; k < n; k++) rr_new += r[k] * r[k];
