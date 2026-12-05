@@ -347,7 +347,7 @@ static void implicit_diffusion_cg_aniso(const double *x, double *out,
 
 /*@ loop invariant 0 <= it <= 500;
     loop assigns it, out[0 .. n-1], r[0 .. n-1], p[0 .. n-1], Ap[0 .. n-1];
-    loop assigns alpha, beta, rr, rr_new, resid, pAp;
+    loop assigns k, alpha, beta, rr, rr_new, resid, pAp;
     loop variant 500 - it; */
     for (it = 0; it < 500 && resid > tol; it++) {
         laplacian_aniso(p, Ap, N, h, kx, ky);
