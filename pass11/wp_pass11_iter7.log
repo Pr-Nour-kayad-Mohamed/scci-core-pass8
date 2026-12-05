@@ -1,0 +1,57 @@
+[kernel] Parsing pass11/imex_mac_v4_pass11.c (with preprocessing)
+[kernel:parser:decimal-float] pass11/imex_mac_v4_pass11.c:250: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function implicit_diffusion_cg_aniso
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1414: Warning: 
+  Neither code nor explicit exits and terminates for function fabs, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1529: Warning: 
+  Neither code nor explicit exits and terminates for function sqrt, generating
+  default clauses. See -generated-spec-* options for more info.
+[wp] Computing [100 goals...]
+[wp] 182 goals scheduled
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite (Qed 208ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_3 (Qed 221ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_2 (Qed 279ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_6 (Qed 450ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_5 (Qed 413ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_4 (Qed 399ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_7 (Qed 615ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_8 (Qed 714ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_9 (Qed 834ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_10 (Qed 869ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_11 (Qed 807ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_14 (Qed 672ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_13 (Qed 634ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_12 (Qed 581ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_15 (Qed 1.7s) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_16 (Qed 985ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_17 (Qed 652ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_18 (Qed 1.2s) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_assert_rte_is_nan_or_infinite_19 (Qed 1.4s) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_call_laplacian_aniso_requires_3 (Qed 140ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_call_sqrt_requires_finite_arg (Qed 303ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_call_sqrt_requires_arg_positive (Qed 511ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_call_laplacian_aniso_2_requires_3 (Qed 885ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_call_fabs_requires_finite_arg (Qed 835ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_implicit_diffusion_cg_aniso_call_sqrt_2_requires_arg_positive (Qed 1.4s) (Alt-Ergo) (Cached)
+[wp] [Cache] updated:60
+[wp] Proved goals:  157 / 182
+  Qed:             122 (34ms-206ms-1.8s)
+  Alt-Ergo 2.6.2:   35 (217ms-2s-6.9s)
+  Timeout:          25
+[wp] pass11/imex_mac_v4_pass11.c:321: Warning: 
+  Memory model hypotheses for function 'implicit_diffusion_cg_aniso':
+  /*@
+     behavior wp_typed:
+       requires \separated(out + (..), &__fc_errno);
+       requires \separated(out + (0 .. N * N - 1), &__fc_errno);
+       requires \separated(x + (..), &__fc_errno);
+     */
+  static void implicit_diffusion_cg_aniso(double const *x, double *out, int N,
+                                          double h, double dt, double kx,
+                                          double ky);
