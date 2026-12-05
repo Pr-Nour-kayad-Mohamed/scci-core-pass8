@@ -10,7 +10,8 @@ frama-c -wp -wp-rte -wp-prover alt-ergo:2.6.2 -wp-timeout 60 -wp-fct implicit_di
 ## Trajectoire
 | Etape | Commit | Buts | Prouves |
 |---|---|---|---|
-| Premier run WP reel | 78d27fc | 118 | 45 |
+| Baseline (pass11/wp_pass11_baseline.log) | non verifie | 146 | 51 |
+| Premier run WP reel apres iter2 (wp_pass11_iter2.log) | 78d27fc | 118 | 45 |
 | Iter 3c | 9e318c7 | 178 | 126 |
 | Iter 4 (memcpy -> boucle) | 0439b40 | 189 | 143 |
 | Iter 5 (separation vs cg_*) | 11b4912 | 189 | 144 |
