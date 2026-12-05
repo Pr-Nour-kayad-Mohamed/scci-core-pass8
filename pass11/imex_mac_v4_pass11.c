@@ -22,6 +22,13 @@
 #include <math.h>
 #include <string.h>
 
+#define CG_ANISO_MAX_N 256
+static double cg_r  [CG_ANISO_MAX_N * CG_ANISO_MAX_N];
+static double cg_p  [CG_ANISO_MAX_N * CG_ANISO_MAX_N];
+static double cg_Ap [CG_ANISO_MAX_N * CG_ANISO_MAX_N];
+static double cg_Ax [CG_ANISO_MAX_N * CG_ANISO_MAX_N];
+
+
 
 /* =====================================================================
  * GHOST CODE ACSL — décharge Frama-C/WP
@@ -236,10 +243,7 @@ static void implicit_diffusion_cg(const double *x, double *out,
                                   int N, double h, double dt, double nu)
 {
     int n = N * N, it, k;
-    double *r  = (double*) malloc(n * sizeof(double));
-    double *p  = (double*) malloc(n * sizeof(double));
-    double *Ap = (double*) malloc(n * sizeof(double));
-    double *Ax = (double*) malloc(n * sizeof(double));
+    double *r = cg_r, *p = cg_p, *Ap = cg_Ap, *Ax = cg_Ax;
     double tol = 1e-13, resid, alpha, beta, rr, rr_new, pAp;
 
     /* out = x (initialisation) */
@@ -293,14 +297,17 @@ static void implicit_diffusion_cg(const double *x, double *out,
         rr = rr_new;
         resid = sqrt(rr);
     }
-    free(r); free(p); free(Ap); free(Ax);
 }
 
 /* CG pour le systeme anisotrope A = I - dt*(kx*dxx + ky*dyy) */
 /*@
-    requires N > 0 && dt >= 0 && kx >= 0 && ky >= 0;
+    requires N > 0 && N <= CG_ANISO_MAX_N;
+    requires dt > 0.0 && kx > 0.0 && ky > 0.0 && h > 0.0;
+    requires \finite(dt) && \finite(kx) && \finite(ky) && \finite(h);
+    requires \forall integer k; 0 <= k < N*N ==> \finite(x[k]);
     requires \valid_read(x + (0 .. N*N-1));
     requires \valid(out + (0 .. N*N-1));
+    requires \separated(x + (0 .. N*N-1), out + (0 .. N*N-1));
     assigns out[0 .. N*N-1];
 */
 static void implicit_diffusion_cg_aniso(const double *x, double *out,
@@ -308,10 +315,7 @@ static void implicit_diffusion_cg_aniso(const double *x, double *out,
                                         double kx, double ky)
 {
     int n = N * N, it, k;
-    double *r  = (double*) malloc(n * sizeof(double));
-    double *p  = (double*) malloc(n * sizeof(double));
-    double *Ap = (double*) malloc(n * sizeof(double));
-    double *Ax = (double*) malloc(n * sizeof(double));
+    double *r = cg_r, *p = cg_p, *Ap = cg_Ap, *Ax = cg_Ax;
     double tol = 1e-13, resid, alpha, beta, rr, rr_new, pAp;
 
     memcpy(out, x, n * sizeof(double));
@@ -339,7 +343,6 @@ static void implicit_diffusion_cg_aniso(const double *x, double *out,
         rr = rr_new;
         resid = sqrt(rr);
     }
-    free(r); free(p); free(Ap); free(Ax);
 }
 
 /* ------------------------------------------------------------------ */
