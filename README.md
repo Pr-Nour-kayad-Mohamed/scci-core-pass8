@@ -1,3 +1,17 @@
+# SCCI-CORE — Passe 11 (dernière)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851893.svg)](https://doi.org/10.5281/zenodo.24851893)
+
+`implicit_diffusion_cg_aniso` : **165/188 buts WP prouvés** (Frama-C 33.0, Alt-Ergo 2.6.2, timeout 60 s). Baseline : 51/146.
+**23 buts résiduels non prouvés**, tous de finitude flottante (absence de débordement non démontrée) : cette passe n'est pas une vérification complète de la fonction.
+
+- Tag : `pass11-final-r2` (remplace `pass11-final`) — résumé : `pass11/PASS11_SUMMARY.md`
+- Release : https://github.com/Pr-Nour-kayad-Mohamed/scci-core-pass8/releases/tag/pass11-final-r2
+- DOI v6 : 10.5281/zenodo.24851893 (toutes versions : 10.5281/zenodo.24702435)
+- SHA-256 de l'archive : `9258c465d547d30b31e3e1d1ab26debe193c79105a8c183ce4ff1d8938c9e751`
+
+---
+
 # SCCI-CORE — Passe 10
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24770332.svg)](https://doi.org/10.5281/zenodo.24770332)
