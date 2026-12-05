@@ -315,7 +315,8 @@ static void implicit_diffusion_cg(const double *x, double *out,
                         cg_Ap + (0 .. N*N-1), cg_Ax + (0 .. N*N-1));
     requires \separated(x + (0 .. N*N-1), cg_r + (0 .. N*N-1), cg_p + (0 .. N*N-1),
                         cg_Ap + (0 .. N*N-1), cg_Ax + (0 .. N*N-1));
-    assigns out[0 .. N*N-1];
+    assigns out[0 .. N*N-1], cg_r[0 .. N*N-1], cg_p[0 .. N*N-1],
+            cg_Ap[0 .. N*N-1], cg_Ax[0 .. N*N-1];
 */
 static void implicit_diffusion_cg_aniso(const double *x, double *out,
                                         int N, double h, double dt,
