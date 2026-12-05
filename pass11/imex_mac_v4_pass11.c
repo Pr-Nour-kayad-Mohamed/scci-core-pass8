@@ -341,12 +341,14 @@ static void implicit_diffusion_cg_aniso(const double *x, double *out,
     }
     rr = 0.0;
 /*@ loop invariant 0 <= k <= n;
+    loop invariant rr >= 0.0;
     loop assigns k, rr;
     loop variant n - k; */
     for (k = 0; k < n; k++) rr += r[k] * r[k];
     resid = sqrt(rr);
 
 /*@ loop invariant 0 <= it <= 500;
+    loop invariant rr >= 0.0;
     loop assigns it, out[0 .. n-1], r[0 .. n-1], p[0 .. n-1], Ap[0 .. n-1];
     loop assigns k, alpha, beta, rr, rr_new, resid, pAp;
     loop variant 500 - it; */
@@ -369,6 +371,7 @@ static void implicit_diffusion_cg_aniso(const double *x, double *out,
         for (k = 0; k < n; k++) r[k] -= alpha * (p[k] - dt * Ap[k]);
         rr_new = 0.0;
 /*@ loop invariant 0 <= k <= n;
+    loop invariant rr_new >= 0.0;
     loop assigns k, rr_new;
     loop variant n - k; */
         for (k = 0; k < n; k++) rr_new += r[k] * r[k];
