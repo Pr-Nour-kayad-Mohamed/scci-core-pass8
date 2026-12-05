@@ -303,8 +303,8 @@ static void implicit_diffusion_cg(const double *x, double *out,
 /*@
     requires N > 0 && N <= CG_ANISO_MAX_N;
     requires dt > 0.0 && kx > 0.0 && ky > 0.0 && h > 0.0;
-    requires \finite(dt) && \finite(kx) && \finite(ky) && \finite(h);
-    requires \forall integer k; 0 <= k < N*N ==> \finite(x[k]);
+    requires \is_finite(dt) && \is_finite(kx) && \is_finite(ky) && \is_finite(h);
+    requires \forall integer k; 0 <= k < N*N ==> \is_finite(x[k]);
     requires \valid_read(x + (0 .. N*N-1));
     requires \valid(out + (0 .. N*N-1));
     requires \separated(x + (0 .. N*N-1), out + (0 .. N*N-1));
