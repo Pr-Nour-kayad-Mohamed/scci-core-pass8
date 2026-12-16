@@ -1,0 +1,273 @@
+[kernel] Parsing pass11/imex_mac_v4_pass11.c (with preprocessing)
+[kernel:parser:decimal-float] pass11/imex_mac_v4_pass11.c:266: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function project
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:626: Warning: 
+  Neither code nor explicit exits and terminates for function malloc,
+  generating default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:642: Warning: 
+  Neither code nor explicit exits and terminates for function free, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1414: Warning: 
+  Neither code nor explicit exits and terminates for function fabs, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/string.h:137: Warning: 
+  Neither code nor explicit exits and terminates for function memcpy,
+  generating default clauses. See -generated-spec-* options for more info.
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] FRAMAC_SHARE/libc/stdlib.h:628: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (\freeable(p))
+[wp] FRAMAC_SHARE/libc/stdlib.h:634: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (freed: \allocable(\at(p,wp:pre)))
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:502: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:496: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:494: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:492: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:491: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:488: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:485: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:483: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:481: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:479: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:479: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:476: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:474: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:467: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:466: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] FRAMAC_SHARE/libc/stdlib.h:614: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (allocation: \fresh{Old, Here}(\at(\result,wp:post),\at(size,wp:pre)))
+[wp] FRAMAC_SHARE/libc/stdlib.h:615: Warning: \aligned not yet implemented
+[wp] pass11/imex_mac_v4_pass11.c:462: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:461: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:460: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:459: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:458: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] Computing [100 goals...]
+[wp] Computing [200 goals...]
+[wp] 273 goals scheduled
+[wp] [Timeout] typed_project_terminates_part09 (Qed 1.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_terminates_part08 (Qed 616ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_terminates_part07 (Qed 583ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_terminates_part06 (Qed 402ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_terminates_part05 (Qed 251ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_terminates_part04 (Qed 195ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_terminates_part03 (Qed 146ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_terminates_part02 (Qed 106ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access (Qed 329ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_2 (Qed 27ms) (Alt-Ergo)
+[wp] [Timeout] typed_project_terminates_part14 (Qed 2.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_terminates_part13 (Qed 956ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_terminates_part12 (Qed 924ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_terminates_part11 (Qed 982ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_terminates_part10 (Qed 1.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_division_by_zero (Qed 330ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_6 (Qed 512ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_5 (Qed 413ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_4 (Qed 432ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_3 (Qed 403ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_2 (Qed 393ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite (Qed 437ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_4 (Qed 525ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_7 (Qed 517ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_6 (Qed 442ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_5 (Qed 462ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_4 (Qed 411ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_3 (Qed 588ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_2 (Qed 453ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_10 (Qed 361ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_12 (Qed 439ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_18 (Qed 476ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_17 (Qed 558ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_16 (Qed 420ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_26 (Qed 547ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_27 (Qed 444ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_28 (Qed 505ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_29 (Qed 1.6s) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_30 (Qed 744ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_7 (Qed 657ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_8 (Qed 644ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_31 (Qed 567ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_10 (Qed 824ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_9 (Qed 609ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_8 (Qed 500ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_11 (Qed 1.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_10 (Qed 1.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_13 (Qed 723ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_12 (Qed 1.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_11 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_12 (Qed 1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_15 (Qed 1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_13 (Qed 922ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_14 (Qed 1.7s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_15 (Qed 1.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_16 (Qed 1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_18 (Qed 1.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_17 (Qed 1.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_17 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_19 (Qed 1.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_18 (Qed 1.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_21 (Qed 1.7s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_19 (Qed 1.7s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_22 (Qed 1.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_20 (Qed 1.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_24 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_25 (Qed 1.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_22 (Qed 1.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_21 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_23 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_24 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_27 (Qed 1.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_25 (Qed 1.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_28 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_42 (Qed 1.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_division_by_zero_7 (Qed 5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_43 (Qed 5.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_26 (Qed 4.9s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_27 (Qed 5.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_29 (Qed 5.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_28 (Qed 5.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_30 (Qed 5.7s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_30 (Qed 5.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_32 (Qed 6.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_45 (Qed 6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_33 (Qed 6.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_48 (Qed 5.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_49 (Qed 5.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_53 (Qed 5.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_51 (Qed 6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_55 (Qed 5.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_54 (Qed 6.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_34 (Qed 5.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_33 (Qed 5.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_32 (Qed 6.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_is_nan_or_infinite_35 (Qed 6.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_36 (Qed 6.8s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_mem_access_34 (Qed 5.9s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_61 (Qed 4.9s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_60 (Qed 6.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_64 (Qed 7.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_63 (Qed 6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_62 (Qed 5.8s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_65 (Qed 6.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assert_rte_signed_overflow_66 (Qed 7.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part04 (Qed 163ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part02 (Qed 124ms) (Alt-Ergo) (Stronger, 3 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part06 (Qed 102ms) (Alt-Ergo) (Stronger, 5 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part08 (Qed 164ms) (Alt-Ergo) (Stronger, 6 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part13 (Qed 186ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part10 (Qed 174ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part15 (Qed 288ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part17 (Qed 390ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part21 (Qed 591ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part20 (Qed 559ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part22 (Qed 869ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part24 (Qed 753ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part29 (Qed 1.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part27 (Qed 836ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part30 (Qed 1.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part33 (Qed 1.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part35 (Qed 5.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part34 (Qed 1.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part37 (Qed 6.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part38 (Qed 5s) (Alt-Ergo) (Stronger, 12 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part40 (Qed 4.7s) (Alt-Ergo) (Stronger, 14 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part39 (Qed 4.8s) (Alt-Ergo) (Stronger, 13 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part41 (Qed 4.7s) (Alt-Ergo) (Stronger, 15 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part42 (Qed 5.5s) (Alt-Ergo) (Stronger, 16 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part02 (Qed 74ms) (Alt-Ergo) (Stronger, 3 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part04 (Qed 105ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part06 (Qed 165ms) (Alt-Ergo) (Stronger, 5 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part08 (Qed 245ms) (Alt-Ergo) (Stronger, 6 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part10 (Qed 188ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part13 (Qed 228ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part15 (Qed 336ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part17 (Qed 420ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part20 (Qed 475ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part21 (Qed 436ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part22 (Qed 878ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part24 (Qed 1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part27 (Qed 1.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part30 (Qed 1.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part29 (Qed 1.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part33 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part34 (Qed 1.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part35 (Qed 4.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part37 (Qed 5.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part38 (Qed 5.4s) (Alt-Ergo) (Stronger, 12 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part39 (Qed 5.3s) (Alt-Ergo) (Stronger, 13 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part40 (Qed 5.3s) (Alt-Ergo) (Stronger, 14 warnings)
+[wp] [Timeout] typed_project_assigns_exit_part41 (Qed 5s) (Alt-Ergo) (Stronger, 15 warnings)
+[wp] [Timeout] typed_project_call_memcpy_requires_valid_src (Qed 637ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_memcpy_requires_valid_dest (Qed 614ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_memcpy_requires_separation (Qed 727ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_laplacian_requires (Qed 519ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_laplacian_requires_2 (Qed 505ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_laplacian_requires_3 (Qed 558ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_laplacian_2_requires_2 (Qed 1.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_laplacian_2_requires (Qed 1.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_fabs_requires_finite_arg (Qed 1.1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_laplacian_2_requires_3 (Qed 1.2s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_enforce_gauge_requires (Qed 5.0s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_enforce_gauge_requires_2 (Qed 5.9s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_enforce_gauge_requires_3 (Qed 4.6s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_enforce_gauge_requires_4 (Qed 4s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_call_free_2_requires_freeable (Qed 4.6s) (Alt-Ergo) (Degenerated, 14 warnings)
+[wp] [Timeout] typed_project_call_free_requires_freeable (Qed 5s) (Alt-Ergo) (Degenerated, 11 warnings)
+[wp] [Timeout] typed_project_call_free_4_requires_freeable (Qed 4.7s) (Alt-Ergo) (Degenerated, 16 warnings)
+[wp] [Timeout] typed_project_call_free_3_requires_freeable (Qed 5.3s) (Alt-Ergo) (Degenerated, 15 warnings)
+[wp] [Timeout] typed_project_call_free_5_requires_freeable (Qed 4.9s) (Alt-Ergo) (Degenerated, 17 warnings)
+[wp] Proved goals:  102 / 273
+  Qed:              79 (27ms-1.6s-7.6s)
+  Alt-Ergo 2.6.2:   23 (515ms-8.5s-30.5s)
+  Timeout:         171
+[wp] FRAMAC_SHARE/libc/stdlib.h:626: Warning: 
+  Memory model hypotheses for function 'malloc':
+  /*@ behavior wp_typed:
+        ensures \separated(\result, &__fc_errno); */
+  extern void *malloc(size_t size);
+[wp] pass11/imex_mac_v4_pass11.c:454: Warning: 
+  Memory model hypotheses for function 'project':
+  /*@
+     behavior wp_typed:
+       requires \separated(&__fc_errno, {uf + (..), vf + (..)});
+       requires \separated(uf + (0 .. N * N - 1), &__fc_errno);
+       requires \separated(vf + (0 .. N * N - 1), &__fc_errno);
+     */
+  static void project(double *uf, double *vf, int N, double h, double rho0,
+                      double dt);

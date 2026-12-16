@@ -1,0 +1,2 @@
+[kernel] User Error: source file 'pass12_gate_v2_MUTANT.c' does not exist
+[kernel] Frama-C aborted: invalid user input.

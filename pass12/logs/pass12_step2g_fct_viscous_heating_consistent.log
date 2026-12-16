@@ -1,0 +1,95 @@
+[kernel] Parsing pass11/imex_mac_v4_pass11.c (with preprocessing)
+[kernel:parser:decimal-float] pass11/imex_mac_v4_pass11.c:266: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function viscous_heating_consistent
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:626: Warning: 
+  Neither code nor explicit exits and terminates for function malloc,
+  generating default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:642: Warning: 
+  Neither code nor explicit exits and terminates for function free, generating
+  default clauses. See -generated-spec-* options for more info.
+[wp] pass11/imex_mac_v4_pass11.c:533: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] FRAMAC_SHARE/libc/stdlib.h:628: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (\freeable(p))
+[wp] FRAMAC_SHARE/libc/stdlib.h:634: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (freed: \allocable(\at(p,wp:pre)))
+[wp] pass11/imex_mac_v4_pass11.c:533: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:531: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] FRAMAC_SHARE/libc/stdlib.h:614: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (allocation: \fresh{Old, Here}(\at(\result,wp:post),\at(size,wp:pre)))
+[wp] FRAMAC_SHARE/libc/stdlib.h:615: Warning: \aligned not yet implemented
+[wp] pass11/imex_mac_v4_pass11.c:528: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:527: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] 47 goals scheduled
+[wp] Warning: Goal Property:
+    running prover Alt-Ergo:2.6.2 failed ([Why3 Error] Type mismatch between ieee_float.Float64.t and real)
+[wp] [Failure] typed_viscous_heating_consistent_assert_rte_is_nan_or_infinite_5 (Qed 160ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] Warning: Goal Property:
+    running prover Alt-Ergo:2.6.2 failed ([Why3 Error] Type mismatch between ieee_float.Float64.t and real)
+[wp] [Failure] typed_viscous_heating_consistent_assert_rte_is_nan_or_infinite_6 (Qed 113ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] Warning: Goal Property:
+    running prover Alt-Ergo:2.6.2 failed ([Why3 Error] Type mismatch between ieee_float.Float64.t and real)
+[wp] [Failure] typed_viscous_heating_consistent_assert_rte_is_nan_or_infinite_7 (Qed 189ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_is_nan_or_infinite_4 (Qed 115ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_is_nan_or_infinite_3 (Qed 131ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_is_nan_or_infinite_2 (Qed 88ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_is_nan_or_infinite (Qed 83ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_signed_overflow_2 (Qed 17ms) (Alt-Ergo)
+[wp] [Timeout] typed_viscous_heating_consistent_ensures_nonneg (Qed 94ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_terminates_part2 (Qed 64ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_mem_access (Qed 142ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_normal_part01 (Qed 39ms) (Alt-Ergo) (Stronger, 3 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_mem_access_5 (Qed 208ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_mem_access_4 (Qed 153ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_mem_access_3 (Qed 156ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assert_rte_mem_access_2 (Qed 208ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_normal_part05 (Qed 57ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_normal_part06 (Qed 148ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_normal_part03 (Qed 87ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_exit_part01 (Qed 35ms) (Alt-Ergo) (Stronger, 3 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_normal_part10 (Qed 105ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_normal_part09 (Qed 107ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_normal_part08 (Qed 88ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_exit_part03 (Qed 52ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_exit_part08 (Qed 140ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_exit_part06 (Qed 80ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_exit_part05 (Qed 130ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_call_laplacian_requires_3 (Qed 46ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_call_laplacian_requires (Qed 65ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_assigns_exit_part09 (Qed 292ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_call_free_2_requires_freeable (Qed 115ms) (Alt-Ergo) (Degenerated, 9 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_call_free_requires_freeable (Qed 101ms) (Alt-Ergo) (Degenerated, 6 warnings)
+[wp] [Timeout] typed_viscous_heating_consistent_call_laplacian_2_requires_3 (Qed 47ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] Proved goals:   14 / 47
+  Qed:              13 (17ms-78ms-292ms)
+  Alt-Ergo 2.6.2:    1 (628ms)
+  Failed:            3
+  Timeout:          30
+[wp] FRAMAC_SHARE/libc/stdlib.h:626: Warning: 
+  Memory model hypotheses for function 'malloc':
+  /*@ behavior wp_typed:
+        ensures \separated(\result, &__fc_errno); */
+  extern void *malloc(size_t size);
+[wp] pass11/imex_mac_v4_pass11.c:522: Warning: 
+  Memory model hypotheses for function 'viscous_heating_consistent':
+  /*@
+     behavior wp_typed:
+       requires \separated(&__fc_errno, {uf + (..), vf + (..)});
+       requires \separated(src + (..), &__fc_errno);
+       requires \separated(src + (0 .. N * N - 1), &__fc_errno);
+     */
+  static void viscous_heating_consistent(double const *uf, double const *vf,
+                                         double *src, int N, double h,
+                                         double eta, double rho0, double cv);

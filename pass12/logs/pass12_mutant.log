@@ -1,0 +1,12 @@
+[kernel] Parsing pass12_gate_MUTANT.c (with preprocessing)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function gate_command
+[rte:annot] annotating function tool_bus_check
+[wp] 23 goals scheduled
+[wp] Proved goals:   25 / 25
+  Terminating:       1
+  Unreachable:       1
+  Qed:              20 (12ms-15ms-215ms)
+  Alt-Ergo 2.6.2:    3 (61ms-83ms)

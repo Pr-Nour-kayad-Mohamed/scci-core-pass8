@@ -1,0 +1,105 @@
+[kernel] Parsing pass11/imex_mac_v4_pass11.c (with preprocessing)
+[kernel:parser:decimal-float] pass11/imex_mac_v4_pass11.c:266: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function project
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:626: Warning: 
+  Neither code nor explicit exits and terminates for function malloc,
+  generating default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:642: Warning: 
+  Neither code nor explicit exits and terminates for function free, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1414: Warning: 
+  Neither code nor explicit exits and terminates for function fabs, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/string.h:137: Warning: 
+  Neither code nor explicit exits and terminates for function memcpy,
+  generating default clauses. See -generated-spec-* options for more info.
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] FRAMAC_SHARE/libc/stdlib.h:628: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (\freeable(p))
+[wp] FRAMAC_SHARE/libc/stdlib.h:634: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (freed: \allocable(\at(p,wp:pre)))
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:507: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:502: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:496: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:494: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:492: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:491: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:488: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:485: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:483: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:481: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:479: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:479: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] pass11/imex_mac_v4_pass11.c:476: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:474: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:467: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] pass11/imex_mac_v4_pass11.c:466: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] FRAMAC_SHARE/libc/stdlib.h:614: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (allocation: \fresh{Old, Here}(\at(\result,wp:post),\at(size,wp:pre)))
+[wp] FRAMAC_SHARE/libc/stdlib.h:615: Warning: \aligned not yet implemented
+[wp] pass11/imex_mac_v4_pass11.c:462: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:461: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:460: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:459: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] pass11/imex_mac_v4_pass11.c:458: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] 84 goals scheduled
+[wp] [Timeout] typed_project_assigns_normal_part08 (Qed 51ms) (Alt-Ergo) (Stronger, 6 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part06 (Qed 43ms) (Alt-Ergo) (Stronger, 5 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part04 (Qed 37ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part02 (Qed 31ms) (Alt-Ergo) (Stronger, 3 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part15 (Qed 158ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part13 (Qed 231ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part10 (Qed 82ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part17 (Qed 306ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part20 (Qed 405ms) (Alt-Ergo) (Stronger, 7 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part21 (Qed 411ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part22 (Qed 390ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part30 (Qed 1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part29 (Qed 1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part27 (Qed 435ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part24 (Qed 456ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part33 (Qed 1s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part35 (Qed 4.5s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part34 (Qed 1.3s) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part41 (Qed 2.9s) (Alt-Ergo) (Stronger, 15 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part40 (Qed 3.4s) (Alt-Ergo) (Stronger, 14 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part39 (Qed 3.2s) (Alt-Ergo) (Stronger, 13 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part38 (Qed 2.7s) (Alt-Ergo) (Stronger, 12 warnings)
+[wp] [Timeout] typed_project_assigns_normal_part37 (Qed 2.4s) (Alt-Ergo) (Stronger, 9 warnings)
+[kernel] User Interruption (Ctrl-C)

@@ -1,0 +1,26 @@
+nohup: ignoring input
+[kernel] Parsing pass11/imex_mac_v4_pass11.c (with preprocessing)
+[kernel:parser:decimal-float] pass11/imex_mac_v4_pass11.c:266: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function laplacian_aniso
+[wp] 95 goals scheduled
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_4_preserved (Qed 2s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_7 (Qed 1.7s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_6 (Qed 1.6s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_5 (Qed 1.5s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_4 (Qed 1.5s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_3 (Qed 1.9s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_10 (Qed 5.6s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_9 (Qed 5.3s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_11 (Qed 9.6s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_12 (Qed 4.7s) (Alt-Ergo)
+[wp] Proved goals:   87 / 97
+  Terminating:       1
+  Unreachable:       1
+  Qed:              52 (21ms-1s-9.6s)
+  Alt-Ergo 2.6.2:   33 (252ms-7.4s-36.2s)
+  Timeout:          10

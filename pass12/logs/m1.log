@@ -1,0 +1,13 @@
+[kernel] Parsing m1.c (with preprocessing)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function gate_command
+[wp] 8 goals scheduled
+[wp] [Stepout] typed_gate_command_ensures_2 (Qed 151ms) (Alt-Ergo)
+[wp] [Stepout] typed_gate_command_ensures (Qed 150ms) (Alt-Ergo)
+[wp] Proved goals:    8 / 10
+  Terminating:     1
+  Unreachable:     1
+  Qed:             6 (38ms)
+  Timeout:         2

@@ -1,0 +1,50 @@
+nohup: ignoring input
+[kernel] Parsing pass11/imex_mac_v4_pass11.c (with preprocessing)
+[kernel:parser:decimal-float] pass11/imex_mac_v4_pass11.c:250: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function laplacian_aniso
+[wp] Computing [100 goals...]
+[wp] 100 goals scheduled
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_2 (Qed 9ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite (Qed 11ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_3 (Qed 98ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_7 (Qed 120ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_6 (Qed 86ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_5 (Qed 88ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_4 (Qed 81ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_9 (Qed 236ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_11 (Qed 460ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_10 (Qed 700ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_3 (Qed 100ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_2 (Qed 82ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_is_nan_or_infinite_12 (Qed 244ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_5 (Qed 134ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_6 (Qed 293ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_17 (Qed 196ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_16 (Qed 116ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_22 (Qed 208ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_20 (Qed 100ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_19 (Qed 106ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_30 (Qed 307ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_32 (Qed 165ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_31 (Qed 246ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_34 (Qed 331ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_33 (Qed 377ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_35 (Qed 223ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_41 (Qed 301ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_40 (Qed 405ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_39 (Qed 287ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_43 (Qed 209ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_42 (Qed 260ms) (Alt-Ergo) (Cached)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_signed_overflow_44 (Qed 592ms) (Alt-Ergo) (Cached)
+[wp] [Cache] updated:54
+[wp] Proved goals:   70 / 102
+  Terminating:       1
+  Unreachable:       1
+  Qed:              46 (9ms-101ms-700ms)
+  Alt-Ergo 2.6.2:   22 (179ms-3.9s-11.9s)
+  Timeout:          32
