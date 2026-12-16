@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "SCCI-CORE Passe 12, étape 2g : contrat de filtre gate_command, essais de mutation et traces de mesure Frama-C/WP. Résultats limités aux fichiers, réglages et à l'environnement de pass12/ ; pas de vérification formelle complète du noyau SCCI"
 title: "SCCI-CORE Pass 12, étape 2g : contrat de filtre gate_command, tests de mutation et traces de mesure (v7)"
 version: "7.0.0"
+doi: 10.5281/zenodo.25292252
 date-released: "2026-12-16"
 license: CC-BY-4.0
 repository-code: "https://github.com/Pr-Nour-kayad-Mohamed/scci-core-pass8"

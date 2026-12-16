@@ -1,4 +1,5 @@
 # SCCI-CORE — Passe 12 (étape 2g, dernière)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25292252.svg)](https://doi.org/10.5281/zenodo.25292252)
 
 Contrat de filtre `gate_command`, tests de mutation et traces de mesure Frama-C/WP. Résultats limités aux fichiers et réglages de `pass12/` : ce n'est pas une vérification complète du noyau SCCI.
 
@@ -6,7 +7,7 @@ Contrat de filtre `gate_command`, tests de mutation et traces de mesure Frama-C/
 - `@assigns` de `project` (Alt-Ergo 2.6.2, timeout 60 s, 10 000 pas) : 37/84 pour le fichier d'origine, 40/85 pour `pass12_test_loop474.c` ; exécution unique.
 - Résumé : `pass12/PASS12_SUMMARY.md`
 - SHA-256 de l'archive v2 : `616762e00a06ef6693c1c98ead703398c23bd36cc9d852304a59cfbe485ebc18`
-- DOI : à renseigner après la release Zenodo.
+- DOI v7 : [10.5281/zenodo.25292252](https://doi.org/10.5281/zenodo.25292252) (toutes versions : 10.5281/zenodo.24702435)
 
 ---
 
