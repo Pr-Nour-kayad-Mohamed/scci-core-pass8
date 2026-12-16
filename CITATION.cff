@@ -1,9 +1,8 @@
 cff-version: 1.2.0
-message: "Vérification formelle ACSL/WP — Passe 11 : implicit_diffusion_cg_aniso, 165/188 buts WP prouvés ; 23 buts résiduels de finitude flottante non prouvés (vérification incomplète)"
-title: "SCCI-CORE Passe 11 — implicit_diffusion_cg_aniso : 165/188 obligations WP prouvées, 23 résiduels de finitude flottante (v6)"
-version: "6.0.0"
-doi: 10.5281/zenodo.24851893
-date-released: "2026-12-05"
+message: "SCCI-CORE Passe 12, étape 2g : contrat de filtre gate_command, essais de mutation et traces de mesure Frama-C/WP. Résultats limités aux fichiers, réglages et à l'environnement de pass12/ ; pas de vérification formelle complète du noyau SCCI"
+title: "SCCI-CORE Pass 12, étape 2g : contrat de filtre gate_command, tests de mutation et traces de mesure (v7)"
+version: "7.0.0"
+date-released: "2026-12-16"
 license: CC-BY-4.0
 repository-code: "https://github.com/Pr-Nour-kayad-Mohamed/scci-core-pass8"
 authors:
@@ -12,6 +11,9 @@ authors:
     affiliation: "MENFOP, République de Djibouti"
     orcid: "https://orcid.org/0009-0002-1443-7599"
 related-resources:
+  - type: software
+    title: "SCCI-CORE Passe 11 (v6) : implicit_diffusion_cg_aniso, 165/188 obligations WP prouvées"
+    doi: "10.5281/zenodo.24851893"
   - type: software
     title: "SCCI-CORE — Passe 10 (v5) : enforce_gauge, gauge_elements prouvée"
     doi: "10.5281/zenodo.24772931"
