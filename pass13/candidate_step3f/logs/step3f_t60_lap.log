@@ -1,0 +1,52 @@
+[kernel] Parsing pass12/src/imex_mac_v4_step3f.c (with preprocessing)
+[kernel:parser:decimal-float] pass12/src/imex_mac_v4_step3f.c:310: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[wp] Warning: Skipped RTE guards: unaligned pointers (\aligned not supported)
+[wp] Warning: Skipped RTE guards: invalid function pointer calls (\valid_function not supported)
+[rte:annot] annotating function add_x
+[rte:annot] annotating function dbl_x
+[rte:annot] annotating function sub_d
+[rte:annot] annotating function mul_k
+[rte:annot] annotating function add_p
+[rte:annot] annotating function mul_w
+[rte:annot] annotating function laplacian_aniso
+[wp] Computing [100 goals...]
+[wp] Computing [200 goals...]
+[wp] Computing [300 goals...]
+[wp] Computing [400 goals...]
+[wp] Computing [500 goals...]
+[wp] Computing [600 goals...]
+[wp] Computing [700 goals...]
+[wp] 708 goals scheduled
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_5_preserved_part3 (Qed 886ms) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_5_preserved_part2 (Qed 962ms) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_5_preserved_part1 (Qed 1.4s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_5_preserved_part7 (Qed 1.7s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_5_preserved_part6 (Qed 2.9s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_6_preserved_part1 (Qed 3.4s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_6_preserved_part2 (Qed 2.4s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_invariant_6_preserved_part3 (Qed 3.2s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_5_part1 (Qed 906ms) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_5_part3 (Qed 846ms) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_4_part3 (Qed 1.4s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_4_part1 (Qed 1.6s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_4_part6 (Qed 1.6s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_5_part1 (Qed 1.9s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_5_part3 (Qed 2.2s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_5_part6 (Qed 2.6s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_5_part7 (Qed 2.4s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_6_part1 (Qed 1.9s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_assert_rte_mem_access_6_part3 (Qed 1.9s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_assigns_2_part91 (Qed 1.8s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_assigns_2_part92 (Qed 1.7s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_loop_assigns_2_part90 (Qed 2.2s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_call_add_x_requires_part2 (Qed 2.2s) (Alt-Ergo)
+[wp] [Timeout] typed_laplacian_aniso_call_add_x_2_requires_part7 (Qed 1.8s) (Alt-Ergo)
+[wp] Proved goals:  696 / 720
+  Terminating:       6
+  Unreachable:       6
+  Qed:             506 (1ms-361ms-3.4s)
+  Alt-Ergo 2.6.2:  178 (216ms-3.9s-40.9s)
+  Timeout:          24
